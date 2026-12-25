@@ -25,9 +25,9 @@
 ### Parkinson’s Disease Experiment Control & Visualization App *(SRH University Exam Project)*
 A full-stack academic application for guiding clinical study sessions and visualizing multi-channel sensor signals *(designed for local evaluation; not deployed in production)*.
 
-- **Frontend — [`pks-app`](https://github.com/wax0714/pks-app)**  
+- **Frontend — [`pks-app`](https://github.com/chilapho/pks-app)**  
   React 18 + TypeScript (`strict`) + Vite · 4-step guided experiment wizard · SWR polling & filterable experiment table · Synchronized Recharts signal charts (mouth opening, sound pressure, foot speed, step lengths) with brush zoom & toggleable Avg/Median reference lines.
-- **Backend — [`pks-backend`](https://github.com/wax0714/pks-backend)**  
+- **Backend — [`pks-backend`](https://github.com/chilapho/pks-backend)**  
   NestJS 11 + TypeScript · JWT authentication & composable RBAC guards (`AuthGuard`, `BlockedGuard`, `RolesGuard`) · Reverse-proxy API gateway (`http-proxy-middleware`) · Dynamic Swagger/OpenAPI spec merging · Jest unit tests + Supertest E2E mock-server tests.
 
 ---

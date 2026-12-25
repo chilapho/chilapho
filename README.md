@@ -7,7 +7,7 @@
 - 💼 **Looking for:** English-speaking **Working Student (*Werkstudent*)** Web Developer roles in Berlin  
   *(Available up to 20 hrs/week during semesters, 40 hrs/week during semester breaks)*
 - 🌐 **Languages:** English (C1) · Cantonese (Native) · Mandarin (Fluent) · German (A2)
-- 📫 **Connect:** [LinkedIn](https://linkedin.com/in/chi-lap-ho-886918219) · [wax.xazfpox.hcl@gmail.com](mailto:wax.xazfpox.hcl@gmail.com)
+- 📫 **Connect:** [LinkedIn](https://linkedin.com/in/chi-lap-ho-william) · [wax.xazfpox.hcl@gmail.com](mailto:wax.xazfpox.hcl@gmail.com)
 
 ---
 
@@ -40,4 +40,4 @@ A full-stack academic application for guiding clinical study sessions and visual
 
 ---
 
-*If you're hiring a Working Student developer in Berlin who brings production IT discipline and modern TypeScript skills, feel free to reach out on [LinkedIn](https://linkedin.com/in/chi-lap-ho-886918219)!*
+*If you're hiring a Working Student developer in Berlin who brings production IT discipline and modern TypeScript skills, feel free to reach out on [LinkedIn](https://linkedin.com/in/chi-lap-ho-william)!*
